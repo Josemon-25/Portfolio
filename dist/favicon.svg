@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="jjGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#08090D" stroke="url(#jjGrad)" stroke-width="2.5" />
+  <path d="M24 19V37C24 41.4183 20.4183 45 16 45C13.7909 45 12 43.2091 12 41" stroke="#F5F5F7" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M44 19V37C44 41.4183 40.4183 45 36 45C33.7909 45 32 43.2091 32 41" stroke="url(#jjGrad)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="44" cy="14" r="2.5" fill="#8B5CF6" />
+</svg>
